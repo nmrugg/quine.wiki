@@ -57,9 +57,9 @@ Simply running the program from the command line will display the source code, b
 So if you want to confirm that this quine really works, you can just run the following:
 
 <pre>node /**/a &gt; /**/out 2&gt;&amp;1
-cmp /**/a /**/out</pre>
+diff -s /**/a /**/out</pre>
 
-If you see no messages, that means they are equal bit for bit.
+It should reply with `Files /**/a and /**/out are identical`.
 
 And if you&#8217;re wondering why `a:3` is valid JavaScript code, it&#8217;s because `a:` is a `label`, and `3` is merely a `number` primitive that JavaScript simply evaluates to it&#8217;s value. The `caret` (`^`) and final `0` are also valid; since line breaks are ignored, the code becomes `0^0`, which is simply an `XOR` bitwise operation that does absolutely nothing.
 
