@@ -48,7 +48,9 @@ So, here it is, my 21 byte JavaScript quine:
 
 It&#8217;s so ugly it&#8217;s beautiful. And yes, there&#8217;s a line break before and after.
 
-Like I said, it needs to be in a specific path. For this to work, you have to create a folder in the root directory called `**`. The file then needs to be inside `/**` and named `a`. (Did I mention you need root privileges?)
+If you don't understand what's going on, let me explain. Instead of writing a function that prints itself, I wrote some code that throws an error and mimics the error message. And even though it throws an error, the entire program is perfectly valid JavaScript.
+
+However, like I said, it needs to be in a specific path. For this to work, you have to create a folder in the root directory called `**`. The file then needs to be inside `/**` and named `a`. (Did I mention you need root privileges?)
 
 Simply running the program from the command line will display the source code, but if you want to get it to send the source to `stdout`, you need to run it like this:
 
@@ -63,8 +65,6 @@ It should reply with `Files /**/a and /**/out are identical`.
 
 And if you&#8217;re wondering why `a:3` is valid JavaScript code, it&#8217;s because `a:` is a `label`, and `3` is merely a `number` primitive that JavaScript simply evaluates to it&#8217;s value. The `caret` (`^`) and final `0` are also valid; since line breaks are ignored, the code becomes `0^0`, which is simply an `XOR` bitwise operation that does absolutely nothing.
 
-So, what do you think? Is throwing an error cheating?
-
-Can you shorten it further?
+So, what do you think? Can you shorten it further?
 
 I was first going for `//a:3` but couldn&#8217;t get that to work. Could you do something with a regular expression? `/a/;a:3` works too but doesn&#8217;t save you anything.
