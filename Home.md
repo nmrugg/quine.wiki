@@ -29,7 +29,7 @@ After some searching, I [discovered](http://www.2ality.com/2012/09/javascript-qu
 
 </pre>
 
-However, I wasn&#8217;t satisfied. That&#8217;s a whole 52 bytes, and look at all those long keywords like `function` and `console`. Clearly, I&#8217;m going about this the wrong way.
+However, I wasn&#8217;t satisfied. That&#8217;s a whole 52 bytes, and look at all those long keywords like `function` and `console`. Clearly, I&#8217;m going about this the wrong way.<sup>1</sup>
 
 Then I had an idea, but I couldn&#8217;t quite get it to work. But in bed late last night, it came to me (sometimes I think God programs for me in my sleep). It took some time to get it just right, but it works&#8230;with some caveats.
 
@@ -68,3 +68,5 @@ And if you&#8217;re wondering why `a:3` is valid JavaScript code, it&#8217;s bec
 So, what do you think? Can you shorten it further?
 
 I was first going for `//a:3` but couldn&#8217;t get that to work. Could you do something with a regular expression? `/a/;a:3` works too but doesn&#8217;t save you anything.
+
+<blockquote><sup>1</sup> Yes, I know you can make it <a href="https://github.com/nmrugg/quine/blob/master/others/introspective.js">a little shorter</a>, but not short enought.</blockquote>
