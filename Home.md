@@ -1,6 +1,6 @@
 _Originally posted [here](http://nmrugg.wordpress.com/2014/01/18/the-king-of-quines/)._
 
-I was reading a [speech](http://cm.bell-labs.com/who/ken/trust.html) by Ken Thompson yesterday, and I was reminded about [quines](https://en.wikipedia.org/wiki/Quine_%28computing%29). I heard of quines before, but I had never attempted to write one myself. I liked the way he put it:
+I was reading a [speech](http://cm.bell-labs.com/who/ken/trust.html) by Ken Thompson yesterday, and I was reminded about [quines](https://en.wikipedia.org/wiki/Quine_%28computing%29). I had heard of quines before, but I had never attempted to write one myself. I liked the way he put it:
 
 > In college, before video games, we would amuse ourselves by posing programming exercises. One of the favorites was to write the shortest self-reproducing program. [...] If you have never done this, I urge you to try it on your own. The discovery of how to do it is a revelation that far surpasses any benefit obtained by being told how to do it.
 
